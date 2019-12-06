@@ -1,0 +1,39 @@
+#  Current Progress
+
+# Player, NPC and Game World
+### Player - 10%
+-Camera follows player
+-Using pathfinding to find path when clicking on a tile
+-Field of view
+
+### NPC - 5%
+-Some simple tasks
+-Able to follow an entity(ie. Player)
+-Pathfinding
+-Field of View and able to detect entity(ie. Player)
+
+### Map - 5%
+-Solid tiles
+
+# Item
+### Item - 40%
+-Material based equipment and items
+-Consumables that has effects on player stats
+-Readable crafting recipe books
+-Randomly painted potions and metal bar
+-Weapons made from a metal bar will inherit it's multiplier and color
+-Potions start as unidentified
+
+### Equipment System - 20%
+-Supports 2-Hand weapons
+
+### Inventory System - 50%
+-Drag and drop actions
+-Pick up and drop items
+-Item description on long hover
+
+Crafting System - 40%
+-Material-based crafting
+-Able to switch between different materials for crafting
+-Unlockable recipes
+-Recipe filter
