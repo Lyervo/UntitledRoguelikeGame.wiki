@@ -26,10 +26,12 @@
 
 ### Equipment System - 20%
 -Supports 2-Hand weapons
+-Drag and Drop for equip and unequip
 
 ### Inventory System - 50%
--Drag and drop actions
+-Drag and drop actions for dropping, swapping items
 -Pick up and drop items
+-Displays item on ground when move to it's location
 -Item description on long hover
 
 Crafting System - 40%
