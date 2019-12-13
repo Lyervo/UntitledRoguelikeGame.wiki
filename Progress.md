@@ -3,9 +3,9 @@
 # Player, NPC and Game World
 ### Player - 10%
 -Camera follows player
-\n
+
 -Using pathfinding to find path when clicking on a tile
-\n
+
 -Field of view
 
 ### NPC - 5%
