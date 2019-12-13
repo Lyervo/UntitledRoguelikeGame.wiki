@@ -34,7 +34,7 @@
 -Displays item on ground when move to it's location
 -Item description on long hover
 
-Crafting System - 45%
+###Crafting System - 45%
 -Material-based crafting
 -Able to switch between different materials for crafting
 -Unlockable recipes
