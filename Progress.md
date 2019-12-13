@@ -3,13 +3,18 @@
 # Player, NPC and Game World
 ### Player - 10%
 -Camera follows player
+
 -Using pathfinding to find path when clicking on a tile
+
 -Field of view
 
 ### NPC - 5%
 -Some simple tasks
+
 -Able to follow an entity(ie. Player)
+
 -Pathfinding
+
 -Field of View and able to detect entity(ie. Player)
 
 ### Map - 5%
