@@ -23,10 +23,15 @@
 # Item
 ### Item - 40%
 -Material based equipment and items
+
 -Consumables that has effects on player stats
+
 -Readable crafting recipe books
+
 -Randomly painted potions and metal bar
+
 -Weapons made from a metal bar will inherit it's multiplier and color
+
 -Potions start as unidentified
 
 ### Equipment System - 20%
