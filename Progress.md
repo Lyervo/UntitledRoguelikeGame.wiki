@@ -39,4 +39,4 @@
 -Able to switch between different materials for crafting
 -Unlockable recipes
 -Recipe filter
--Recipe takes multiple turns to finish crafting and can be interupted
+-Recipe takes multiple turns to finish crafting and can be interrupted
