@@ -34,6 +34,8 @@
 
 -Potions start as unidentified
 
+-some items have durability/freshness
+
 ### Equipment System - 20%
 -Supports 2-Hand weapons
 
