@@ -21,7 +21,7 @@
 -Solid tiles
 
 # Item
-### Item - 40%
+### Item - 42%
 -Material based equipment and items
 
 -Consumables that has effects on player stats
