@@ -8,7 +8,7 @@
 
 -Field of view
 
-### NPC - 5%
+### NPC - 6%
 -Some simple tasks
 
 -Able to follow an entity(ie. Player)
@@ -16,6 +16,8 @@
 -Pathfinding
 
 -Field of View and able to detect entity(ie. Player)
+
+-Dialogue window
 
 ### Map - 5%
 -Solid tiles
