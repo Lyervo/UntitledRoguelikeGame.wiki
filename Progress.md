@@ -8,8 +8,8 @@
 
 -Field of view
 
-### NPC - 6%
--Some simple tasks
+### NPC - 7%
+-NPC can now plant and harvest plants in a designated zone
 
 -Able to follow an entity(ie. Player)
 
