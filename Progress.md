@@ -8,7 +8,7 @@
 
 -Field of view
 
-### NPC - 7%
+### NPC - 8%
 -NPC can now plant and harvest plants in a designated zone
 
 -Able to follow an entity(ie. Player)
@@ -18,6 +18,8 @@
 -Field of View and able to detect entity(ie. Player)
 
 -Dialogue window
+
+-Trading System
 
 ### Map - 5%
 -Solid tiles
